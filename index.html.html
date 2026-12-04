@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Promociónate: tu book deportivo, tus patrocinadores</title>
+<meta name="description" content="Crea tu book deportivo, muéstrate a marcas locales y consigue patrocinio sin agencias caras.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2326343F'/%3E%3Cpath d='M15 37V11h11a9 9 0 0 1 0 18H21' fill='none' stroke='%23D4A843' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M27 38l10-10m-7 0h7v7' fill='none' stroke='%23D4A843' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F5F7;--surface:#fff;--text:#151C24;--muted:#4F5B67;--line:#D5D9DF;--vt:#26343F;--vb:#26343F;--y:#D4A843;--soft:#E9ECF0;--hd:"Bricolage Grotesque","Arial Black",Impact,sans-serif;--bd:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11161C;--surface:#1A222B;--text:#F2F4F7;--muted:#A7B1BD;--line:#2C3743;--vt:#E0BC63;--soft:#212A34;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11161C;--surface:#1A222B;--text:#F2F4F7;--muted:#A7B1BD;--line:#2C3743;--vt:#E0BC63;--soft:#212A34;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;height:100%}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--bd);overflow-x:hidden;min-height:100%;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--hd);line-height:.98;letter-spacing:-.035em}
+h1{font-size:clamp(3.2rem,12vw,7.8rem);font-weight:800}
+h2{font-size:clamp(2.3rem,7vw,4.4rem);font-weight:800}
+h3{font-size:1.4rem;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+p{max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px;box-shadow:0 0 0 6px var(--vb);border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:clamp(72px,11vw,140px) 0}
+.lead{color:var(--muted);font-size:1.2rem;margin-top:18px}
+.head{margin-bottom:clamp(36px,6vw,64px)}
+header{position:fixed;inset:0 0 auto;z-index:50;padding-top:calc(env(safe-area-inset-top,0px) + 10px)}
+.nav{width:min(1180px,100% - 24px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--surface);border:2px solid var(--text);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:4px 4px 0 var(--text)}
+.logo svg{height:36px;width:auto;display:block}
+.menu{display:none;list-style:none;padding:0;gap:2px}
+.menu a{display:block;padding:9px 12px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.92rem}
+.menu a:hover{background:var(--y);color:#151C24}
+.tools{display:flex;gap:6px;align-items:center}
+.ib{width:46px;height:46px;border-radius:50%;border:0;background:var(--soft);color:var(--text);display:grid;place-items:center;cursor:pointer}
+.ib svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round}
+#mnav{display:none;position:fixed;inset:0;background:var(--vb);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 96px) 28px 40px;overflow:auto;z-index:-1}
+#mnav.open{display:block}
+#mnav a{display:block;font:800 2.2rem/1.25 var(--hd);text-decoration:none;letter-spacing:-.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border-radius:14px;font:700 1.05rem var(--bd);text-decoration:none;border:2px solid #151C24;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:4px 4px 0 #151C24;text-align:center}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #151C24}
+.btn:active{transform:translate(2px,2px);box-shadow:0 0 0 #151C24}
+.btn.y{background:var(--y);color:#151C24}
+.btn.w{background:#fff;color:#151C24}
+.btn.sm{min-height:46px;padding:0 20px;box-shadow:none;border-radius:999px}
+.btn.sm:hover{box-shadow:none}
+.hide-m{display:none}
+.hero{background:var(--vb);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 120px) 0 0;overflow:hidden}
+.hero .g{display:grid;gap:56px;padding-bottom:72px}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero .lead{color:#D3D9E0;font-size:clamp(1.15rem,2.4vw,1.4rem)}
+.cta{display:flex;flex-direction:column;gap:14px;margin-top:36px}
+.bib{background:#fff;color:#151C24;border:3px solid #151C24;border-radius:18px;padding:22px 22px 26px;max-width:340px;margin-inline:auto;transform:rotate(-4deg);box-shadow:8px 8px 0 #151C24;position:relative;animation:sway 7s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(-2deg)}}
+.bib::before,.bib::after{content:"";position:absolute;top:10px;width:12px;height:12px;border-radius:50%;background:var(--vb)}
+.bib::before{left:14px}.bib::after{right:14px}
+.bib .n{font:800 7rem/.9 var(--hd);letter-spacing:-.06em;text-align:center;margin-top:18px}
+.bib b{display:block;font:800 1.5rem var(--hd);letter-spacing:-.02em;margin-top:6px}
+.bib small{color:#4F5B67}
+.fict{font-size:.8rem;margin-top:10px;display:block;color:#4F5B67}
+.strip{background:var(--y);color:#151C24;border-top:3px solid #151C24;padding:30px 0}
+.strip ul{list-style:none;padding:0;display:grid;gap:20px}
+.strip li{font:800 1.35rem/1.1 var(--hd);letter-spacing:-.02em}
+.strip span{display:block;font:500 .95rem var(--bd);letter-spacing:0;margin-top:4px}
+.steps{list-style:none;padding:0;display:grid;gap:36px;counter-reset:s}
+.steps li{border-top:4px solid var(--text);padding-top:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font:800 5.5rem/.9 var(--hd);color:transparent;-webkit-text-stroke:2px var(--vt);letter-spacing:-.05em;margin-bottom:12px}
+.steps p{color:var(--muted);margin-top:10px}
+.band{background:var(--soft)}
+.tabwrap{display:grid;gap:20px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:50px;padding:0 20px;border-radius:12px;border:2px solid var(--text);background:var(--surface);color:var(--text);font:700 1rem var(--bd);cursor:pointer;text-align:left}
+.tabs button[aria-selected="true"]{background:var(--vb);color:#fff;box-shadow:3px 3px 0 var(--text)}
+.panel{background:var(--surface);border:2px solid var(--text);border-radius:20px;padding:clamp(26px,4vw,48px);animation:in .3s ease}
+.panel[hidden]{display:none}
+@keyframes in{from{opacity:0;transform:translateX(10px)}}
+.panel p{color:var(--muted);margin-top:12px}
+.panel ul{margin-top:16px;padding-left:20px}
+.panel li{margin-top:6px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.mini i{aspect-ratio:1;border-radius:14px;background:var(--vb)}
+.mini i:nth-child(2){background:var(--y)}.mini i:nth-child(3){background:var(--soft);border:2px solid var(--text)}
+.grid{display:grid;gap:28px}
+.bibs .bib{max-width:none;animation:none;transform:rotate(-1.5deg);box-shadow:6px 6px 0 #151C24}
+.bibs article:nth-child(2) .bib{transform:rotate(1.5deg)}
+.bibs .bib .n{font-size:5.5rem;text-align:left}
+.bibs p{margin-top:10px;font-size:1rem;color:#151C24}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{background:var(--y);border:2px solid #151C24;border-radius:999px;padding:2px 12px;font-size:.82rem;font-weight:700}
+.rows{display:grid;gap:16px}
+.row{display:grid;gap:14px;background:var(--surface);border:2px solid var(--text);border-radius:20px;padding:26px;align-items:center}
+.row.hot{background:var(--y);color:#151C24;box-shadow:6px 6px 0 var(--text)}
+.row ul{list-style:none;padding:0;display:grid;gap:4px;font-size:.98rem}
+.row li::before{content:"+ ";font-weight:800;color:var(--vt)}
+.row.hot li::before{color:#151C24}
+.price{font:800 3.2rem/1 var(--hd);letter-spacing:-.05em}.price small{font:500 1rem var(--bd);letter-spacing:0;color:var(--muted)}
+.row.hot .price small{color:#151C24}
+.note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.tips{display:grid;gap:28px}
+.tip{border-left:6px solid var(--vb);padding-left:22px}
+.tip p{margin-top:10px;color:var(--muted)}
+.quotes{display:grid;gap:28px}
+.q{font:700 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--hd);letter-spacing:-.03em}
+.q small{display:block;font:500 .95rem var(--bd);letter-spacing:0;color:var(--muted);margin-top:14px}
+details{border-bottom:2px solid var(--text)}
+summary{cursor:pointer;list-style:none;padding:24px 0;font:700 1.25rem/1.2 var(--hd);letter-spacing:-.02em;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:var(--y);color:#151C24;display:grid;place-items:center;font:700 1.5rem/1 var(--bd);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted)}
+.team{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+.team div{border:2px solid var(--text);border-radius:18px;padding:20px;background:var(--surface)}
+.av{width:60px;height:60px;border-radius:14px;background:var(--vb);color:var(--y);display:grid;place-items:center;font:800 1.4rem var(--hd);margin-bottom:14px}
+.team small{color:var(--muted)}
+.contact{background:var(--vb);color:#fff}
+.contact .lead{color:#D3D9E0}
+.two{display:grid;gap:44px}
+form{display:grid;gap:16px;background:#fff;color:#151C24;border:3px solid #151C24;border-radius:22px;padding:clamp(22px,4vw,36px);box-shadow:8px 8px 0 #151C24}
+label{font-weight:700;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:#151C24;background:#EEF0F3;border:2px solid #151C24;border-radius:12px;padding:13px 14px;width:100%;min-height:52px}
+textarea{min-height:120px;resize:vertical}
+#ok{display:none;background:var(--y);border:2px solid #151C24;border-radius:12px;padding:14px;font-weight:700}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.soc a{padding:10px 18px;border:2px solid #fff;border-radius:999px;text-decoration:none;font-weight:700}
+.soc a:hover{background:var(--y);color:#151C24;border-color:var(--y)}
+footer{background:#151C24;color:#F2F4F7;padding:56px 0 calc(40px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:grid;gap:18px}
+footer p{color:#A7B1BD;font-size:.92rem}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media(min-width:640px){.cta{flex-direction:row}.strip ul{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.bibs{grid-template-columns:repeat(2,1fr)}.tips{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){
+.menu{display:flex}.burger{display:none}.hide-m{display:inline-flex}#mnav{display:none!important}
+.hero .g{grid-template-columns:1.4fr .6fr;align-items:center}
+.strip ul{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(4,1fr)}
+.tabwrap{grid-template-columns:260px 1fr;gap:32px;align-items:start}
+.tabs{flex-direction:column;overflow:visible}
+.bibs{grid-template-columns:repeat(3,1fr)}
+.row{grid-template-columns:.8fr 1.4fr .8fr auto;gap:28px}
+.quotes{grid-template-columns:1fr 1fr;gap:56px}
+.team{grid-template-columns:repeat(4,1fr)}
+.two{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#26343F"/><path d="M15 37V11h11a9 9 0 0 1 0 18H21" fill="none" stroke="#D4A843" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 38l10-10m-7 0h7v7" fill="none" stroke="#D4A843" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header>
+<div class="nav">
+<a class="logo" href="#inicio" aria-label="Promociónate, inicio"><svg viewBox="0 0 248 48" role="img" aria-label="Promociónate"><use href="#mk" width="48" height="48"/><text x="60" y="34" font-family="Bricolage Grotesque,Arial Black,Impact,sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="var(--text)">Promociónate</text></svg></a>
+<ul class="menu"><li><a href="#como">Cómo funciona</a></li><li><a href="#book">Tu book</a></li><li><a href="#perfiles">Perfiles</a></li><li><a href="#planes">Planes</a></li><li><a href="#recursos">Recursos</a></li><li><a href="#faq">Dudas</a></li><li><a href="#nosotros">Nosotros</a></li></ul>
+<div class="tools">
+<button class="ib" id="th" aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+<a class="btn y sm hide-m" href="#contacto">Crea tu book</a>
+<button class="ib burger" id="bg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav id="mnav" aria-label="Menú móvil"><a href="#como">Cómo funciona</a><a href="#book">Tu book</a><a href="#perfiles">Perfiles</a><a href="#planes">Planes</a><a href="#recursos">Recursos</a><a href="#faq">Dudas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+</header>
+
+<main>
+<section class="hero" id="inicio" style="padding-bottom:0">
+<div class="wrap g">
+<div>
+<h1>Ponte el dorsal. <em>Que te vean.</em></h1>
+<p class="lead">Crea tu book deportivo en una tarde y preséntate a las marcas de tu ciudad. Sin agencias, sin letra pequeña y con precios para quien empieza.</p>
+<div class="cta"><a class="btn y" href="#contacto">Crea tu book gratis</a><a class="btn w" href="#perfiles">Mira perfiles de ejemplo</a></div>
+</div>
+<div class="bib" aria-label="Ejemplo de book (ficticio)"><div class="n" aria-hidden="true">07</div><b>Nora Vidal</b><small>Tiro con arco · 17 años · Girona</small><span class="fict">Perfil ficticio de ejemplo</span></div>
+</div>
+<div class="strip"><div class="wrap"><ul>
+<li>Book listo en un día<span>Plantilla guiada paso a paso</span></li>
+<li>Marcas de tu zona<span>Patrocinadores cercanos</span></li>
+<li>Todos los deportes<span>También los minoritarios</span></li>
+<li>Desde 0 € al mes<span>Precio orientativo</span></li>
+</ul></div></div>
+</section>
+
+<section id="como"><div class="wrap">
+<div class="head rv"><h2>Cuatro pasos hasta la línea de salida.</h2><p class="lead">No necesitas saber de diseño ni de marketing. Nosotros te guiamos; tú pones las ganas.</p></div>
+<ol class="steps rv">
+<li><h3>Cuéntanos quién eres</h3><p>Unas preguntas sencillas sobre tu deporte, tu nivel y lo que te hace especial.</p></li>
+<li><h3>Sube tu mejor material</h3><p>Fotos, vídeos y resultados. Te decimos qué impresiona más a una marca.</p></li>
+<li><h3>Publica tu book</h3><p>Recibe un enlace único y un PDF listo para enviar o compartir en redes.</p></li>
+<li><h3>Contacta con marcas</h3><p>Plantillas de mensaje y una lista de negocios de tu zona para dar el primer paso.</p></li>
+</ol></div></section>
+
+<section id="book" class="band"><div class="wrap">
+<div class="head rv"><h2>Todo lo que lleva tu book.</h2><p class="lead">Lo que una marca quiere ver en un minuto, ordenado y con tu personalidad.</p></div>
+<div class="tabwrap rv">
+<div class="tabs" role="tablist" aria-label="Contenido del book">
+<button role="tab" aria-selected="true" aria-controls="p0" id="t0">Presentación</button>
+<button role="tab" aria-selected="false" aria-controls="p1" id="t1" tabindex="-1">Trayectoria</button>
+<button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1">Valores</button>
+<button role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1">Fotos</button>
+<button role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1">Contacto</button>
+</div>
+<div>
+<div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><h3>Una presentación que se recuerda</h3><p>Tu foto principal, tu nombre, tu deporte y una frase que te define. La primera impresión: clara y cercana.</p><ul><li>Frase de presentación</li><li>Deporte, categoría y club</li><li>Ciudad y edad</li></ul></div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden><h3>Tu camino, paso a paso</h3><p>Una línea de tiempo con logros, competiciones y marcas personales. Cada resultado cuenta, también los pequeños.</p><ul><li>Resultados y clasificaciones</li><li>Clubes y entrenadores</li><li>Próximos objetivos</li></ul></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Lo que te mueve</h3><p>Esfuerzo, compañerismo, constancia… Las marcas locales buscan personas con quienes compartir valores, no solo un logo en la camiseta.</p><ul><li>Tus tres valores clave</li><li>Tu historia en pocas líneas</li><li>Qué aportas a una marca</li></ul></div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>Imágenes que cuentan</h3><p>Una galería con tus mejores fotos de competición y entreno, con consejos de encuadre y luz para hacerlas con el móvil.</p><div class="mini" aria-hidden="true"><i></i><i></i><i></i></div></div>
+<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Fácil de contactar</h3><p>Un botón directo para que la marca te escriba. Tú decides qué datos compartes.</p><ul><li>Correo y redes sociales</li><li>Botón «Hablemos»</li><li>Descarga en PDF</li></ul></div>
+</div></div></div></section>
+
+<section id="perfiles"><div class="wrap">
+<div class="head rv"><h2>Deportistas como tú.</h2><p class="lead">Así podrían verse tres books. Los perfiles son ficticios y sirven solo de ejemplo.</p></div>
+<div class="grid bibs rv">
+<article><div class="bib"><div class="n" aria-hidden="true">12</div><b>Nora Vidal</b><small>Tiro con arco · 17 años · Girona</small><p>Dos años compitiendo y un sueño: la selección. Busca apoyo para material y desplazamientos.</p><div class="chips"><span class="chip">Deporte minoritario</span><span class="chip">Sub-18</span></div><span class="fict">Perfil ficticio</span></div></article>
+<article><div class="bib"><div class="n" aria-hidden="true">09</div><b>Marc Soler</b><small>Fútbol sala · 22 años · Tordera</small><p>Capitán de un equipo semiprofesional. Ofrece presencia en redes y visibilidad en cada partido en casa.</p><div class="chips"><span class="chip">Semiprofesional</span><span class="chip">Equipo</span></div><span class="fict">Perfil ficticio</span></div></article>
+<article><div class="bib"><div class="n" aria-hidden="true">23</div><b>Aitana Ríos</b><small>Natación · 19 años · Mataró</small><p>Nadadora amateur entre estudios y entrenos. Quiere colaborar con marcas de nutrición y ropa deportiva.</p><div class="chips"><span class="chip">Amateur</span><span class="chip">Universitaria</span></div><span class="fict">Perfil ficticio</span></div></article>
+</div></div></section>
+
+<section id="planes" class="band"><div class="wrap">
+<div class="head rv"><h2>Elige tu categoría.</h2><p class="lead">Precios orientativos y ficticios, solo para mostrar cómo sería el servicio.</p></div>
+<div class="rows rv">
+<article class="row"><h3>Salida</h3><ul><li>Book básico con enlace</li><li>3 fotos</li><li>Guía de primeros pasos</li></ul><p class="price">0 €<small> /mes</small></p><a class="btn w" href="#contacto">Empezar gratis</a></article>
+<article class="row hot"><h3>Competición</h3><ul><li>Book completo y PDF</li><li>Galería sin límite</li><li>Plantillas y lista de marcas</li></ul><p class="price">12 €<small> /mes</small></p><a class="btn w" href="#contacto">Elegir Competición</a></article>
+<article class="row"><h3>Élite</h3><ul><li>Todo lo de Competición</li><li>Dossier de patrocinio a medida</li><li>Revisión por el equipo</li></ul><p class="price">24 €<small> /mes</small></p><a class="btn w" href="#contacto">Elegir Élite</a></article>
+</div>
+<p class="note">Precios ficticios y orientativos. Pueden cambiar en la versión final.</p></div></section>
+
+<section id="recursos"><div class="wrap">
+<div class="head rv"><h2>Entrena también fuera de la pista.</h2><p class="lead">Consejos prácticos y gratuitos para que tu book trabaje por ti.</p></div>
+<div class="tips rv">
+<div class="tip"><h3>Construye tu marca personal</h3><p>Elige tres palabras que te definan y úsalas en foto, biografía y publicaciones. La coherencia genera confianza.</p></div>
+<div class="tip"><h3>Saca partido a tus redes</h3><p>Alterna entrenos, competiciones y vida diaria. Publica con regularidad y responde: las marcas miran quién tiene comunidad real.</p></div>
+<div class="tip"><h3>Cómo escribir a una marca</h3><p>Sé breve y concreto: quién eres, qué ofreces y qué pides. Empieza por negocios de tu barrio y adjunta el enlace a tu book.</p></div>
+<div class="tip"><h3>Prepara tu dossier</h3><p>Una o dos páginas con tu perfil, logros, audiencia y lo que ofreces a cambio. Cuantas menos palabras, mejor.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap">
+<div class="head rv"><h2>Lo que dirían quienes ya lo probaron.</h2><p class="lead">Testimonios de ejemplo escritos para este prototipo. No son opiniones reales.</p></div>
+<div class="quotes rv">
+<blockquote class="q">«En una tarde tenía mi book y un enlace que enseñar. Me sentí por fin profesional.»<small>Laura, remo · testimonio ficticio</small></blockquote>
+<blockquote class="q">«Mi deporte casi no sale en los medios. Con mi book, una tienda del barrio me escuchó.»<small>Pau, esgrima · testimonio ficticio</small></blockquote>
+</div></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:860px">
+<div class="head rv"><h2>Preguntas frecuentes.</h2></div>
+<div class="rv">
+<details open><summary>¿Necesito ser profesional para usar Promociónate?</summary><p>No. Está pensado para deportistas amateurs, semiprofesionales y de deportes minoritarios que quieren empezar a darse a conocer.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>Hay un plan gratuito y planes de pago asequibles. Las cifras de esta web son orientativas y ficticias.</p></details>
+<details><summary>¿Garantizáis un patrocinador?</summary><p>No. Te damos las herramientas y la visibilidad para tener más opciones, pero el acuerdo depende de ti y de la marca.</p></details>
+<details><summary>¿Y si soy menor de edad?</summary><p>Puedes crear tu book con el permiso de tu madre, padre o tutor, que también controlará qué datos se publican.</p></details>
+<details><summary>¿Puedo editar mi book después?</summary><p>Sí, cuando quieras. Añade resultados nuevos y cambia las fotos para mantenerlo al día.</p></details>
+</div></div></section>
+
+<section id="nosotros" class="band"><div class="wrap">
+<div class="head rv"><h2>Somos el Grupo 7.</h2><p class="lead">Creemos que el talento deportivo no debería depender del presupuesto.</p></div>
+<div class="team rv">
+<div><div class="av" aria-hidden="true">PE</div><h3>Paloma Esclapez</h3><small>Grupo 7</small></div>
+<div><div class="av" aria-hidden="true">JI</div><h3>Javier Ibáñez</h3><small>Grupo 7</small></div>
+<div><div class="av" aria-hidden="true">EH</div><h3>Eric Herrera</h3><small>Grupo 7</small></div>
+<div><div class="av" aria-hidden="true">PR</div><h3>Paula Rios</h3><small>Grupo 7</small></div>
+</div></div></section>
+
+<section id="contacto" class="contact"><div class="wrap two">
+<div class="rv"><h2>Da el primer paso.</h2><p class="lead">Cuéntanos quién eres y te escribiremos con los siguientes pasos. El formulario es de ejemplo y no envía datos.</p>
+<div class="soc"><a href="#contacto">Instagram @promocionate_demo</a><a href="#contacto">TikTok @promocionate_demo</a><a href="#contacto">X @promocionate_demo</a></div>
+<p style="margin-top:20px;color:#D3D9E0;font-size:.95rem">Correo de ejemplo: hola@promocionate.example</p></div>
+<form id="f" class="rv">
+<label>Nombre<input name="n" autocomplete="name" required></label>
+<label>Correo electrónico<input type="email" name="e" autocomplete="email" required></label>
+<label>Tu deporte<select name="d"><option>Fútbol sala</option><option>Natación</option><option>Tiro con arco</option><option>Otro</option></select></label>
+<label>Cuéntanos tu objetivo<textarea name="m"></textarea></label>
+<button class="btn y" type="submit">Quiero mi book</button>
+<p id="ok" role="status">¡Genial! En la web real recibirías ahora nuestro mensaje. Este formulario es solo una muestra.</p>
+</form></div></section>
+</main>
+
+<footer><div class="wrap">
+<svg viewBox="0 0 248 48" style="height:38px;width:auto" role="img" aria-label="Promociónate"><use href="#mk" width="48" height="48"/><text x="60" y="34" font-family="Bricolage Grotesque,Arial Black,Impact,sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="#F2F4F7">Promociónate</text></svg>
+<p>Tu book deportivo, tus patrocinadores. Todos los perfiles, testimonios, cifras y precios son ficticios u orientativos.</p>
+<p>Prototipo académico · Grupo 7</p>
+</div></footer>
+
+<script>
+(function(){
+var r=document.documentElement,sk="pm-theme";
+try{var s=localStorage.getItem(sk);if(s)r.setAttribute("data-theme",s)}catch(e){}
+document.getElementById("th").onclick=function(){
+var d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+var n=d==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem(sk,n)}catch(e){}};
+var b=document.getElementById("bg"),m=document.getElementById("mnav");
+function tg(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
+b.onclick=function(){tg(!m.classList.contains("open"))};
+m.querySelectorAll("a").forEach(function(a){a.onclick=function(){tg(false)}});
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on});t.focus()}
+tabs.forEach(function(t,i){t.onclick=function(){sel(t)};t.onkeydown=function(e){if(e.key==="ArrowRight"||e.key==="ArrowDown"){e.preventDefault();sel(tabs[(i+1)%tabs.length])}if(e.key==="ArrowLeft"||e.key==="ArrowUp"){e.preventDefault();sel(tabs[(i+tabs.length-1)%tabs.length])}}});
+document.getElementById("f").onsubmit=function(e){e.preventDefault();document.getElementById("ok").style.display="block"};
+var rv=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.1});rv.forEach(function(x){io.observe(x)})}else{rv.forEach(function(x){x.classList.add("on")})}
+})();
+</script>
+</body>
+</html>
